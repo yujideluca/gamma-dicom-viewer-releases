@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "0.0.1-beta.1",
+  "apk": "gamma-beta-1.apk",
+  "sha256": "56da190d4a7d48252d462f07b742d9645be57a5caaff2b6eacbc88f3512f2e80",
+  "size": 23697855,
+  "notes": "First test version with the updater.",
+  "commit": "3509e03850fd0bace58719ce1c8016c8fc7ec683"
+}
