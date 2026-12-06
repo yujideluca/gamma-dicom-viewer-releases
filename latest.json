@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "0.0.1-beta.2",
-  "apk": "gamma-beta-2.apk",
-  "sha256": "035f313808f70b950e8065b09eae8d8bdec68f4b1534ba6656f5cee97b6c63e8",
-  "size": 23697855,
-  "notes": "Second test version: checks that the update arrives.",
-  "commit": "dbfeeee555a3473ead603e7dfa0652a52e39ec08"
+  "versionCode": 3,
+  "versionName": "0.0.1-beta.3",
+  "apk": "gamma-beta-3.apk",
+  "sha256": "9afa0802482feb8fde4b4c6f7f2b2e4aa03475f0f9f5f1183cded3c9fbd785a6",
+  "size": 23701951,
+  "notes": "Third test version: the update window now says what Android and Google Play Protect will ask; file and folder names are named as not anonymised; tilted series export in their own plane.",
+  "commit": "c0916fb2593b82a7c04eed46cd9c51f0a615cbca"
 }
