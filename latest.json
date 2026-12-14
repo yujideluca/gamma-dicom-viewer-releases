@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "0.0.1-beta.3",
-  "apk": "gamma-beta-3.apk",
-  "sha256": "9afa0802482feb8fde4b4c6f7f2b2e4aa03475f0f9f5f1183cded3c9fbd785a6",
-  "size": 23701951,
-  "notes": "Third test version: the update window now says what Android and Google Play Protect will ask; file and folder names are named as not anonymised; tilted series export in their own plane.",
-  "commit": "c0916fb2593b82a7c04eed46cd9c51f0a615cbca"
+  "versionCode": 11,
+  "versionName": "0.0.1-beta.11",
+  "apk": "gamma-beta-11.apk",
+  "sha256": "3b20d680192060fcd16e368163a6fb0628a29d806118655e49e421d1f9d6786b",
+  "size": 24353505,
+  "notes": "A study now keeps the same number on its own page as in the study list; a ZIP is counted like its folder and says which entries it left out; every screen opens at its top and Back returns to where you were; ZIP64 archives open.",
+  "commit": "6ef8ae613e3cd38e7fd67f77aefdc9225f69b379"
 }
