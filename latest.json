@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.0.1-beta.11",
-  "apk": "gamma-beta-11.apk",
-  "sha256": "3b20d680192060fcd16e368163a6fb0628a29d806118655e49e421d1f9d6786b",
-  "size": 24353505,
-  "notes": "A study now keeps the same number on its own page as in the study list; a ZIP is counted like its folder and says which entries it left out; every screen opens at its top and Back returns to where you were; ZIP64 archives open.",
-  "commit": "6ef8ae613e3cd38e7fd67f77aefdc9225f69b379"
+  "versionCode": 12,
+  "versionName": "0.0.1-beta.12",
+  "apk": "gamma-beta-12.apk",
+  "sha256": "95441fe239774cd11cce02a07fb0376c44e870802aa0a0dd70e4d4aef2ef0086",
+  "size": 24365793,
+  "notes": "Colours are right in more file formats (lossless JPEG, JPEG 2000, JPEG-LS, RLE); a black box now works in the DICOM export of YBR 4:2:2 colour pictures; self-extracting ZIP archives open; a series stored as several multi-volume files is listed per file and per volume; the study list counts a picture stored in several formats like its own page does.",
+  "commit": "c7744333a7522e57df74a8bc67b9051204b41649"
 }
