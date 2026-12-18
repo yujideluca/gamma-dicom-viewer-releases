@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.0.1-beta.12",
-  "apk": "gamma-beta-12.apk",
-  "sha256": "95441fe239774cd11cce02a07fb0376c44e870802aa0a0dd70e4d4aef2ef0086",
-  "size": 24365793,
-  "notes": "Colours are right in more file formats (lossless JPEG, JPEG 2000, JPEG-LS, RLE); a black box now works in the DICOM export of YBR 4:2:2 colour pictures; self-extracting ZIP archives open; a series stored as several multi-volume files is listed per file and per volume; the study list counts a picture stored in several formats like its own page does.",
-  "commit": "c7744333a7522e57df74a8bc67b9051204b41649"
+  "versionCode": 13,
+  "versionName": "0.0.1-beta.13",
+  "apk": "gamma-beta-13.apk",
+  "sha256": "e0a71a4808780b2f4966bcad9bf476b3d7543c2a7b793b15766b7a705bce1d6f",
+  "size": 24369889,
+  "notes": "Large series need about half the memory while they load (a 1011-slice CT peaked at 1.7 GB, now under 1 GB); on a phone with little free memory Gamma offers a slice range earlier instead of a load it cannot afford; the About page shows the Beta version.",
+  "commit": "b185400452e731ad5851eeb28755bc03097f596a"
 }
