@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "0.0.1-beta.13",
-  "apk": "gamma-beta-13.apk",
-  "sha256": "e0a71a4808780b2f4966bcad9bf476b3d7543c2a7b793b15766b7a705bce1d6f",
-  "size": 24369889,
-  "notes": "Large series need about half the memory while they load (a 1011-slice CT peaked at 1.7 GB, now under 1 GB); on a phone with little free memory Gamma offers a slice range earlier instead of a load it cannot afford; the About page shows the Beta version.",
-  "commit": "b185400452e731ad5851eeb28755bc03097f596a"
+  "versionCode": 15,
+  "versionName": "0.0.1-beta.15",
+  "apk": "gamma-beta-15.apk",
+  "sha256": "b873f68a99aa9b694eab344bc9510b09fabfe7701f38e5585dc344277c1d2051",
+  "size": 24750590,
+  "notes": "Works on Android 7 to 9 (needs Android System WebView 96 or newer); the update check accepts genuine updates on Android 9; the page no longer lies under the system bars.",
+  "commit": "2691098ce9d54a566505fefddba750bb462d3554"
 }
